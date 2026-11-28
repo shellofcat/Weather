@@ -1,10 +1,10 @@
 {
-  "updated_iso": "2026-11-29T05:12:02.145780+11:00",
-  "updated_display": "5:12 AM AEDT",
+  "updated_iso": "2026-11-29T06:11:18.340167+11:00",
+  "updated_display": "6:11 AM AEDT",
   "timezone": "AEDT",
   "tides": {
-    "sydney_live_m": "0.66",
-    "botany_live_m": "0.66",
+    "sydney_live_m": "0.64",
+    "botany_live_m": "0.64",
     "events": [
       {
         "type": "L",
@@ -23,14 +23,14 @@
     "winds": [
       {
         "name": "W Wedding Cake",
-        "speed_kts": "12.0",
+        "speed_kts": "13.0",
         "gust_kts": "17.0",
         "dir_deg": 292,
         "dir_cardinal": "WNW"
       },
       {
         "name": "Fort Denison",
-        "speed_kts": "4.0",
+        "speed_kts": "5.0",
         "gust_kts": "6.0",
         "dir_deg": 292,
         "dir_cardinal": "WNW"
@@ -44,17 +44,17 @@
       },
       {
         "name": "Obs Hill",
-        "speed_kts": "7.0",
-        "gust_kts": "7.0",
+        "speed_kts": "6.0",
+        "gust_kts": "6.0",
         "dir_deg": 292,
         "dir_cardinal": "WNW"
       }
     ],
     "swell": {
       "name": "Sydney Offshore (Long Reef)",
-      "hs_m": "1.34",
-      "hmax_m": "2.24",
-      "tp_s": "7.5",
+      "hs_m": "1.30",
+      "hmax_m": "2.17",
+      "tp_s": "7.7",
       "dir_deg": 68,
       "dir_cardinal": "ENE"
     }
@@ -65,39 +65,39 @@
       {
         "name": "Kurnell",
         "speed_kts": "9.0",
-        "gust_kts": "10.0",
-        "dir_deg": 270,
-        "dir_cardinal": "W"
+        "gust_kts": "11.0",
+        "dir_deg": 292,
+        "dir_cardinal": "WNW"
       },
       {
         "name": "Airport",
-        "speed_kts": "8.0",
-        "gust_kts": "10.0",
+        "speed_kts": "11.0",
+        "gust_kts": "15.0",
         "dir_deg": 292,
         "dir_cardinal": "WNW"
       },
       {
         "name": "Wattamolla",
-        "speed_kts": "3.0",
-        "gust_kts": "5.0",
-        "dir_deg": 292,
-        "dir_cardinal": "WNW"
+        "speed_kts": "5.0",
+        "gust_kts": "6.0",
+        "dir_deg": 248,
+        "dir_cardinal": "WSW"
       },
       {
         "name": "Bellambi",
         "speed_kts": "7.0",
-        "gust_kts": "11.0",
-        "dir_deg": 135,
-        "dir_cardinal": "SE"
+        "gust_kts": "14.0",
+        "dir_deg": 180,
+        "dir_cardinal": "S"
       }
     ],
     "swell": {
       "name": "Botany Offshore",
-      "hs_m": "1.48",
-      "hmax_m": "2.47",
-      "tp_s": "7.7",
-      "dir_deg": 71,
-      "dir_cardinal": "ENE"
+      "hs_m": "--",
+      "hmax_m": "--",
+      "tp_s": "--",
+      "dir_deg": "--",
+      "dir_cardinal": "--"
     }
   }
 }
