@@ -1,20 +1,20 @@
 {
-  "updated_iso": "2026-12-02T21:59:33.160914+11:00",
-  "updated_display": "9:59 PM AEDT",
+  "updated_iso": "2026-12-03T00:07:21.894751+11:00",
+  "updated_display": "12:07 AM AEDT",
   "timezone": "AEDT",
   "tides": {
-    "sydney_live_m": "0.54",
-    "botany_live_m": "0.54",
+    "sydney_live_m": "0.78",
+    "botany_live_m": "0.78",
     "events": [
-      {
-        "type": "L",
-        "time": "10:00pm",
-        "height_m": "0.54"
-      },
       {
         "type": "H",
         "time": "4:00am",
         "height_m": "1.55"
+      },
+      {
+        "type": "L",
+        "time": "10:00am",
+        "height_m": "0.78"
       }
     ]
   },
@@ -23,39 +23,39 @@
     "winds": [
       {
         "name": "W Wedding Cake",
-        "speed_kts": "15.0",
-        "gust_kts": "18.0",
+        "speed_kts": "13.0",
+        "gust_kts": "15.0",
         "dir_deg": 22,
         "dir_cardinal": "NNE"
       },
       {
         "name": "Fort Denison",
-        "speed_kts": "1.0",
-        "gust_kts": "4.0",
-        "dir_deg": 338,
-        "dir_cardinal": "NNW"
+        "speed_kts": "0.0",
+        "gust_kts": "0.0",
+        "dir_deg": "--",
+        "dir_cardinal": "--"
       },
       {
         "name": "North Head",
         "speed_kts": "13.0",
-        "gust_kts": "20.0",
+        "gust_kts": "17.0",
         "dir_deg": 22,
         "dir_cardinal": "NNE"
       },
       {
         "name": "Obs Hill",
-        "speed_kts": "4.0",
-        "gust_kts": "4.0",
-        "dir_deg": 135,
-        "dir_cardinal": "SE"
+        "speed_kts": "5.0",
+        "gust_kts": "5.0",
+        "dir_deg": 112,
+        "dir_cardinal": "ESE"
       }
     ],
     "swell": {
       "name": "Sydney Offshore (Long Reef)",
-      "hs_m": "1.42",
-      "hmax_m": "2.37",
-      "tp_s": "6.5",
-      "dir_deg": 64,
+      "hs_m": "1.30",
+      "hmax_m": "2.17",
+      "tp_s": "6.8",
+      "dir_deg": 67,
       "dir_cardinal": "ENE"
     }
   },
@@ -64,29 +64,29 @@
     "winds": [
       {
         "name": "Kurnell",
-        "speed_kts": "18.0",
-        "gust_kts": "20.0",
-        "dir_deg": 68,
-        "dir_cardinal": "ENE"
+        "speed_kts": "7.0",
+        "gust_kts": "8.0",
+        "dir_deg": 45,
+        "dir_cardinal": "NE"
       },
       {
         "name": "Airport",
-        "speed_kts": "12.0",
-        "gust_kts": "16.0",
-        "dir_deg": 22,
-        "dir_cardinal": "NNE"
+        "speed_kts": "4.0",
+        "gust_kts": "4.0",
+        "dir_deg": 45,
+        "dir_cardinal": "NE"
       },
       {
         "name": "Wattamolla",
-        "speed_kts": "13.0",
-        "gust_kts": "18.0",
+        "speed_kts": "10.0",
+        "gust_kts": "13.0",
         "dir_deg": 0,
         "dir_cardinal": "N"
       },
       {
         "name": "Bellambi",
-        "speed_kts": "3.0",
-        "gust_kts": "4.0",
+        "speed_kts": "6.0",
+        "gust_kts": "7.0",
         "dir_deg": 0,
         "dir_cardinal": "N"
       }
