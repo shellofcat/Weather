@@ -1,20 +1,20 @@
 {
-  "updated_iso": "2026-12-27T12:44:55.149810+11:00",
-  "updated_display": "12:44 PM AEDT",
+  "updated_iso": "2026-12-27T18:50:32.536051+11:00",
+  "updated_display": "6:50 PM AEDT",
   "timezone": "AEDT",
   "tides": {
-    "sydney_live_m": "1.94",
-    "botany_live_m": "1.94",
+    "sydney_live_m": "0.47",
+    "botany_live_m": "0.47",
     "events": [
-      {
-        "type": "L",
-        "time": "6:00pm",
-        "height_m": "0.41"
-      },
       {
         "type": "H",
         "time": "12:00am",
         "height_m": "1.51"
+      },
+      {
+        "type": "L",
+        "time": "5:00am",
+        "height_m": "0.65"
       }
     ]
   },
@@ -25,36 +25,36 @@
         "name": "W Wedding Cake",
         "speed_kts": "7.0",
         "gust_kts": "8.0",
-        "dir_deg": 90,
-        "dir_cardinal": "E"
+        "dir_deg": 45,
+        "dir_cardinal": "NE"
       },
       {
         "name": "Fort Denison",
-        "speed_kts": "6.0",
-        "gust_kts": "12.0",
-        "dir_deg": 292,
-        "dir_cardinal": "WNW"
+        "speed_kts": "4.0",
+        "gust_kts": "7.0",
+        "dir_deg": 45,
+        "dir_cardinal": "NE"
       },
       {
         "name": "North Head",
         "speed_kts": "8.0",
         "gust_kts": "10.0",
-        "dir_deg": 45,
-        "dir_cardinal": "NE"
+        "dir_deg": 22,
+        "dir_cardinal": "NNE"
       },
       {
         "name": "Obs Hill",
-        "speed_kts": "8.0",
-        "gust_kts": "8.0",
-        "dir_deg": 112,
-        "dir_cardinal": "ESE"
+        "speed_kts": "9.0",
+        "gust_kts": "9.0",
+        "dir_deg": 90,
+        "dir_cardinal": "E"
       }
     ],
     "swell": {
       "name": "Sydney Offshore (Long Reef)",
-      "hs_m": "1.16",
-      "hmax_m": "1.94",
-      "tp_s": "7.8",
+      "hs_m": "1.04",
+      "hmax_m": "1.74",
+      "tp_s": "7.7",
       "dir_deg": 107,
       "dir_cardinal": "ESE"
     }
@@ -66,38 +66,38 @@
         "name": "Kurnell",
         "speed_kts": "11.0",
         "gust_kts": "14.0",
-        "dir_deg": 90,
-        "dir_cardinal": "E"
+        "dir_deg": 68,
+        "dir_cardinal": "ENE"
       },
       {
         "name": "Airport",
-        "speed_kts": "6.0",
-        "gust_kts": "10.0",
-        "dir_deg": 0,
-        "dir_cardinal": "N"
-      },
-      {
-        "name": "Wattamolla",
-        "speed_kts": "10.0",
+        "speed_kts": "11.0",
         "gust_kts": "15.0",
         "dir_deg": 45,
         "dir_cardinal": "NE"
       },
       {
+        "name": "Wattamolla",
+        "speed_kts": "10.0",
+        "gust_kts": "16.0",
+        "dir_deg": 22,
+        "dir_cardinal": "NNE"
+      },
+      {
         "name": "Bellambi",
-        "speed_kts": "13.0",
-        "gust_kts": "17.0",
-        "dir_deg": 45,
-        "dir_cardinal": "NE"
+        "speed_kts": "3.0",
+        "gust_kts": "5.0",
+        "dir_deg": 0,
+        "dir_cardinal": "N"
       }
     ],
     "swell": {
       "name": "Botany Offshore",
-      "hs_m": "--",
-      "hmax_m": "--",
-      "tp_s": "--",
-      "dir_deg": "--",
-      "dir_cardinal": "--"
+      "hs_m": "1.28",
+      "hmax_m": "2.14",
+      "tp_s": "7.8",
+      "dir_deg": 118,
+      "dir_cardinal": "ESE"
     }
   }
 }
